@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: Inter, sans-serif;
+  
+  --color-legal-navy: #1F4788;
+  --color-legal-gray-50: #F9FAFB;
+  --color-legal-gray-100: #F3F4F6;
+  --color-legal-gray-200: #E5E7EB;
+  --color-legal-gray-300: #D1D5DB;
+  --color-legal-gray-400: #9CA3AF;
+  --color-legal-gray-500: #6B7280;
+  --color-legal-gray-600: #4B5563;
+  --color-legal-gray-700: #374151;
+  --color-legal-gray-800: #1F2937;
+  --color-legal-gray-900: #111827;
+  
+  /* Additional v4 overrides can be added here */
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply font-sans bg-white text-legal-gray-800 selection:bg-legal-navy selection:text-white;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #F9FAFB;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #D1D5DB;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #1F4788;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply px-6 py-3 bg-legal-navy text-white font-sans font-medium rounded-sm hover:bg-legal-gray-900 transition-all duration-500 shadow-md hover:shadow-xl active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-legal-gray-100 text-legal-gray-800 font-sans font-medium rounded-sm hover:bg-legal-gray-200 transition-all duration-300;
+  }
+
+  .nav-link {
+    @apply text-sm font-medium font-sans uppercase tracking-[0.2em] text-legal-gray-500 hover:text-legal-navy transition-colors duration-200;
+  }
+
+  .headline-serif {
+    @apply font-serif font-bold text-legal-gray-800 leading-tight;
+  }
+}
+
+@keyframes slide-down {
+  from { transform: translateY(-10%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.animation-slide-down {
+  animation: slide-down 0.4s ease-out;
+}
