@@ -16,12 +16,11 @@ const AdminLogin = () => {
     setLoading(true);
     setError('');
 
-    // Admin Credentials
-    // Email: admin@legaledge.co
-    // Pass: Admin@2026
+    const ADMIN_EMAIL = import.meta.env.VITE_ADMIN_EMAIL;
+    const ADMIN_PASS = import.meta.env.VITE_ADMIN_PASS;
 
     setTimeout(() => {
-      if (email === 'admin@legaledge.co' && password === 'Admin@2026') {
+      if (email === ADMIN_EMAIL && password === ADMIN_PASS) {
         localStorage.isAdmin = 'true';
         navigate('/admin');
       } else {

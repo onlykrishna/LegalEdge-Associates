@@ -16,12 +16,11 @@ const ClientLogin = () => {
     setLoading(true);
     setError('');
 
-    // Client Credentials
-    // Email: client@legaledge.co
-    // Pass: Client@2026
+    const CLIENT_EMAIL = import.meta.env.VITE_CLIENT_EMAIL;
+    const CLIENT_PASS = import.meta.env.VITE_CLIENT_PASS;
 
     setTimeout(() => {
-      if (email === 'client@legaledge.co' && password === 'Client@2026') {
+      if (email === CLIENT_EMAIL && password === CLIENT_PASS) {
         localStorage.isClient = 'true';
         navigate('/client/dashboard');
       } else {
