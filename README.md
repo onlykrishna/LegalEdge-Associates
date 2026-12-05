@@ -1,16 +1,24 @@
-# React + Vite
+# LegalEdge Associates — Law Firm Web & Case Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A **React + Vite + Firebase** web application for a legal practice featuring practice area showcases, client inquiry forms, case details modal, and an admin layout.
 
-Currently, two official plugins are available:
+🌐 **Live Demo:** [legaledge-associates.vercel.app](https://legaledge-associates.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Key Features
 
-## React Compiler
+- **Validated Client Forms:** React Hook Form + Zod schema validation for legal consultations.
+- **Interactive Case Previews:** `CaseDetailsModal`, data visualizations via Recharts, and Framer Motion transitions.
+- **Firebase Integration & Admin Layout:** Separate public `Layout` and `AdminLayout` powered by Firebase and environment-configured keys.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- **Frontend:** React, Vite, Tailwind CSS, React Router, React Hook Form, Zod, Recharts, Framer Motion
+- **Backend & Hosting:** Firebase, Vercel
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Setup & Installation
+
+```bash
+npm install
+cp .env.example .env
+npm run dev
+```
